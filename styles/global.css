@@ -1,0 +1,32 @@
+:root {
+  /* 🎨 Colors */
+  --color-background: #e9ecff;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-primary: #808dfd;
+
+  /* 🔤 Fonts */
+  --font-primary: "Anek Tamil", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-geist: "Geist", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-white);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
